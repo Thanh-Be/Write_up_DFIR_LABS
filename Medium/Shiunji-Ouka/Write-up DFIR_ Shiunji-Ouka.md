@@ -1,5 +1,5 @@
 ---
-title: 'Write-up DFIR: Shiunji-Ouka'
+title: 'Write-up Shiunji-Ouka'
 
 ---
 
