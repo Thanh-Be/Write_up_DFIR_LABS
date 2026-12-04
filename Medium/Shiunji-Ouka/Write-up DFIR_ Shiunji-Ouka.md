@@ -25,7 +25,7 @@ title: 'Write-up Shiunji-Ouka'
 3. Mã đó mã hóa file bằng thuật toán gì, khóa ở đâu?
 4. Giải mã file tài liệu thế nào để lấy flag?
 
-![image](https://hackmd.io/_uploads/S1MR6JkeQe.png)
+
 
 
 ## 2. Làm quen với image
